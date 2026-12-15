@@ -4,9 +4,15 @@ I’m a computer engineering student interested in **data mining**, **machine le
 
 [LinkedIn](https://www.linkedin.com/in/amirhosseinjafarzadeh/) &nbsp; · &nbsp; [Email](mailto:amir.j2002.2980@gmail.com) &nbsp; · &nbsp; [Stack Overflow](https://stackoverflow.com/users/27904232)
 
-## CS50 projects
+## Harvard CS50x · 2026
 
-I completed multiple programming projects as part of [Harvard’s CS50](https://cs50.harvard.edu/).
+I submitted **27 assignments** across C, Python, SQL, web development and Scratch. Three projects shaped my interest in working with data.
+
+- **Fiftyville** · I used SQL joins to connect witness accounts with transaction and travel records in a fictional investigation.
+- **Songs** · I queried a music catalog to compare audio features across tracks and artists.
+- **Finance** · I built a simulated stock portfolio with Flask and SQLite, tracking purchases, sales and cash balances.
+
+**[Explore all 27 CS50x assignments →](https://github.com/Amir-Jefferson/Amir-Jefferson/blob/main/CS50.md)**
 
 ## Selected public work
 
@@ -17,6 +23,6 @@ I completed multiple programming projects as part of [Harvard’s CS50](https://
 
 ## Technical skills
 
-**Languages** &nbsp; Python · C++ · C#<br>
-**Databases & frameworks** &nbsp; MySQL · .NET<br>
-**Web** &nbsp; HTML · CSS
+**Languages** &nbsp; Python · SQL · C · C++ · C# · JavaScript<br>
+**Databases & frameworks** &nbsp; SQLite · MySQL · Flask · .NET<br>
+**Markup & styling** &nbsp; HTML · CSS
