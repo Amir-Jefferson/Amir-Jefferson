@@ -2,7 +2,7 @@
 
 I’m interested in bringing AI into web applications. Right now I’m studying data mining and exploring how the way we store data shapes what we can learn from it.
 
-[LinkedIn](https://www.linkedin.com/in/amirhosein-jafarzadeh-467814297/) &nbsp; · &nbsp; [Stack Overflow](https://stackoverflow.com/users/27904232) &nbsp; · &nbsp; [Email](mailto:amir.j2002.2980@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/amirhosseinjafarzadeh/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B4z0viCjkR8qk4OaMc%2B%2FINw%3D%3D) &nbsp; · &nbsp; [Stack Overflow](https://stackoverflow.com/users/27904232) &nbsp; · &nbsp; [Email](mailto:amir.j2002.2980@gmail.com)
 
 ## Selected projects
 
