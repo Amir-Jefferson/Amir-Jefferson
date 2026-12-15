@@ -1,20 +1,22 @@
-<img src="./banner.png" width="100%" alt="Hi, I’m Amir. Computer engineering student and @Amir-Jefferson on GitHub." />
+<img src="./banner.png" width="100%" alt="Amir · Computer Engineering Student · Data Mining, Machine Learning and Explainable AI" />
 
-I’m interested in bringing AI into web applications. Right now I’m studying data mining and exploring how the way we store data shapes what we can learn from it.
+I’m a computer engineering student interested in **data mining**, **machine learning** and **explainable AI (XAI)**. I want to understand which patterns in a dataset hold up on new examples and how to explain an individual prediction.
 
-[LinkedIn](https://www.linkedin.com/in/amirhosseinjafarzadeh/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B4z0viCjkR8qk4OaMc%2B%2FINw%3D%3D) &nbsp; · &nbsp; [Stack Overflow](https://stackoverflow.com/users/27904232) &nbsp; · &nbsp; [Email](mailto:amir.j2002.2980@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/amirhosseinjafarzadeh/) &nbsp; · &nbsp; [Email](mailto:amir.j2002.2980@gmail.com) &nbsp; · &nbsp; [Stack Overflow](https://stackoverflow.com/users/27904232)
 
-## Selected projects
+## CS50 projects
 
-**[Student Records ↗](https://github.com/Amir-Jefferson/mycpp)** &nbsp; `C++`
+I completed multiple programming projects as part of [Harvard’s CS50](https://cs50.harvard.edu/).
 
-I built a linked list to manage student records. Each node holds a student’s details and a pointer to the next record. The console menu lets you look up a student by ID and update their GPA or course load.
+## Selected public work
 
-**[Shop Information ↗](https://github.com/Amir-Jefferson/ShopInformationwithC-)** &nbsp; `C#` &nbsp; `.NET 9`
+| Project | Implementation |
+| :--- | :--- |
+| **[Student Records](https://github.com/Amir-Jefferson/mycpp)** | Built a singly linked list in **C++** to store student records, look up IDs and update grades. |
+| **[Shop Information](https://github.com/Amir-Jefferson/ShopInformationwithC-)** | Built a **C#** console app with **.NET 9** and LINQ to manage customer records and parse product lists. |
 
-A console app for managing customers and their product lists. Here I used C#’s built-in collections and LINQ to turn comma-separated input into a list of products for each customer.
+## Technical skills
 
-## Tools I use
-
-**Programming** &nbsp; `Python` &nbsp; `C++` &nbsp; `C#`<br>
-**Web & data** &nbsp; `.NET` &nbsp; `HTML` &nbsp; `CSS` &nbsp; `MySQL`
+**Languages** &nbsp; Python · C++ · C#<br>
+**Databases & frameworks** &nbsp; MySQL · .NET<br>
+**Web** &nbsp; HTML · CSS
